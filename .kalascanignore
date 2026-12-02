@@ -1,0 +1,14 @@
+# .kalascanignore
+#
+# False positives for KalaScan static analysis rules.
+# Each entry suppresses ALL findings in the listed file.
+
+# False positive: sury-unlocker.sh is a legitimate system administration
+# script that installs the official Sury PHP repository on Debian-based
+# systems. The curl command downloads the official GPG keyring from
+# packages.sury.org (the standard Sury repo setup procedure).
+#
+# Triggers:
+#   - url-fetch-command: "curl -sSLo" used to download the official
+#     debsuryorg-archive-keyring.deb from packages.sury.org
+sury-unlocker.sh
