@@ -24,6 +24,12 @@ For **enterprise-grade security requirements**, use **commercially supported sol
   - **Status:** **SHA-pinned via lockfile**
   - **Details:** Workflow files reference actions by version tag (required for Renovate's `minimumReleaseAge` cooldown), but the commit actually executed on the runner is pinned via `.github/workflows/actions.lock`, maintained automatically by Renovate (`gh-actions-lock`).
 
+### Lockfile review
+
+The `actions.lock` file is reviewed on every pull request and push and on a daily schedule by [actions-lock-review](https://github.com/feresbr1/actions-lock-review). It detects: repojacking, impostor commits, rollbacks, moved tags, fresh releases, outdated runtimes, archived actions, brand-new repos, unpinned container images, dropped workflows, invalid entries, new third-party actions, branch-locked entries, and refs that moved on.
+
+This provides a second layer of defense beyond the lockfile itself: even if an attacker compromises a tag or re-registers a repository name, the change is flagged before merge.
+
 ---
 
 ## CI hardening
@@ -42,6 +48,12 @@ Ideally, this project aims to enforce a strict egress policy using Harden Runner
 - Low‑risk jobs (read‑only, no secrets) should use `egress-policy: audit`, because scanning and analysis tools may legitimately contact changing endpoints over time and hard blocking would add too much maintenance overhead.
 
 In practice, not all jobs currently run in `block` mode: most jobs use `egress-policy: audit` today, and block mode may be enabled selectively for the most sensitive workflows as maintenance capacity allows.
+
+---
+
+## Malware & persistence scanning
+
+The repository is scanned for malware, backdoors, and persistence mechanisms using [KalaScan](https://github.com/wahidhendrawan/KalaScan) — a Rust-based scanner combining YARA/regex signatures, sandboxed execution with `strace` telemetry, and ATT&CK mapping. Scans run on every pull request and push and on a daily schedule.
 
 ---
 

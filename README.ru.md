@@ -323,7 +323,7 @@ RUN apt-get install -y php7.4
 
 ## 👨‍💻 Автор
 
-[Alex] - [https://github.com/alex2276564]
+Alex: <https://github.com/alex2276564>
 
 Если вам понравился этот проект или он оказался полезным, поставьте ⭐ на GitHub!
 
