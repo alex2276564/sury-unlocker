@@ -24,4 +24,4 @@ ignorePatterns:
   - pattern: '^https://www\.gnu\.org/.*$'
 
   # opentunnel - blocks automated scrapers
-  - pattern: '^https://www\.opentunnel\.net/.*$'
+  - pattern: '^https://(www\.)?opentunnel\.net/.*$'
