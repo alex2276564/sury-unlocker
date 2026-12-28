@@ -11,12 +11,12 @@ workflows:
         - 'feresbr1/actions-lock-review@v1.0.1'
         - 'github/codeql-action@v4.39.7'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'jdx/arbitre@v3.0.0'
+        - 'jdx/arbitre@v3.1.0'
         - 'socketdev/action@v1.4.0'
         - 'step-security/action-shellcheck@v2.0.0'
-        - 'step-security/harden-runner@v2.24.0'
+        - 'step-security/harden-runner@v2.24.1'
         - 'step-security/setup-bun@v2.2.0'
-        - 'trufflesecurity/trufflehog@v3.100.2'
+        - 'trufflesecurity/trufflehog@v3.101.0'
         - 'umbrelladocs/action-linkspector@v1.5.5'
         - 'wahidhendrawan/kalascan@v1.27.0'
     '.github/workflows/scheduled-security.yml':
@@ -25,15 +25,15 @@ workflows:
         - 'feresbr1/actions-lock-review@v1.0.1'
         - 'github/codeql-action@v4.39.7'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'jdx/arbitre@v3.0.0'
+        - 'jdx/arbitre@v3.1.0'
         - 'socketdev/action@v1.4.0'
-        - 'step-security/harden-runner@v2.24.0'
+        - 'step-security/harden-runner@v2.24.1'
         - 'wahidhendrawan/kalascan@v1.27.0'
     '.github/workflows/scorecard.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@v4.39.7'
         - 'ossf/scorecard-action@v2.6.0'
-        - 'step-security/harden-runner@v2.24.0'
+        - 'step-security/harden-runner@v2.24.1'
 dependencies:
     'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae':
         ref: 'v5.0.5'
@@ -90,9 +90,9 @@ dependencies:
         commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
         owner_id: 9919
         repo_id: 1217640442
-    'jdx/arbitre@v3.0.0':
-        ref: 'v3.0.0'
-        commit: 'sha1-89e2bcc95c89e7d4509061a19636c436f808a726'
+    'jdx/arbitre@v3.1.0':
+        ref: 'v3.1.0'
+        commit: 'sha1-e96132ce6c8d7f0053b56b652f86d8b5ae3e8ef5'
         owner_id: 216188
         repo_id: 1404951382
         uses:
@@ -117,9 +117,9 @@ dependencies:
         commit: 'sha1-93e3a10f8992244473b1c679f7736a92f197445b'
         owner_id: 88700172
         repo_id: 1253017203
-    'step-security/harden-runner@v2.24.0':
-        ref: 'v2.24.0'
-        commit: 'sha1-a0aec960f8e7f7f2a0335a089fb53d28a4bedeab'
+    'step-security/harden-runner@v2.24.1':
+        ref: 'v2.24.1'
+        commit: 'sha1-2729a7c62761011636927c1fdd6ae297c79cf96c'
         owner_id: 88700172
         repo_id: 422287306
     'step-security/setup-bun@v2.2.0':
@@ -127,9 +127,9 @@ dependencies:
         commit: 'sha1-f1c78846064a4951fd28c52a0b983ad02ec9d5bd'
         owner_id: 88700172
         repo_id: 975502337
-    'trufflesecurity/trufflehog@v3.100.2':
-        ref: 'v3.100.2'
-        commit: 'sha1-1b6c76a75e7c73c7b84fab503cc15fe4d3b1a821'
+    'trufflesecurity/trufflehog@v3.101.0':
+        ref: 'v3.101.0'
+        commit: 'sha1-3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47'
         owner_id: 79229934
         repo_id: 77726177
     'umbrelladocs/action-linkspector@v1.5.5':
